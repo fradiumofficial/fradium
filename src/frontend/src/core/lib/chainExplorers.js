@@ -259,8 +259,8 @@ export const CHAIN_EXPLORERS = {
 
   // Zcash
   zcash: {
-    name: "Zcash Explorer",
-    baseUrl: "https://explorer.zcha.in/accounts/",
+    name: "ZecBlock",
+    baseUrl: "https://zecblock.com/address/",
     icon: "🟡",
   },
 
